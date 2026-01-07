@@ -7,6 +7,9 @@ This project demonstrates real-world CRUD operations, REST API design, database 
 
 
 
+
+
+
 Features
 
 ➕ Add new students (Name & Email)
@@ -25,9 +28,15 @@ Features
 
 
 
+
+
+
 🔗 Live Demo
 
 🚧 Coming soon (deployment planned)
+
+
+
 
 
 
@@ -40,6 +49,8 @@ Frontend
 .TypeScript
 
 .Axios
+
+
 
 
 
@@ -57,6 +68,8 @@ Backend
 
 
 
+
+
 Tools
 
 Git & GitHub
@@ -64,6 +77,10 @@ Git & GitHub
 VS Code
 
 Postman
+
+
+
+
 
 
 
@@ -89,6 +106,9 @@ TSA/
 
 
 
+
+
+
 ⚙️ Environment Configuration
 
 Create a .env file inside the backend directory:
@@ -97,6 +117,9 @@ DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=
 DB_NAME=tsa_students
+
+
+
 
 
 🗄️ Database Setup
@@ -111,10 +134,14 @@ CREATE TABLE students (
 );
 
 
+
+
 ▶️ How to Run Locally
 1️⃣ Clone the Repository
-git clone git@github.com:YOUR_GITHUB_USERNAME/TSA.git
+git clone [git@github.com:YOUR_GITHUB_USERNAME/TSA.git](https://github.com/ReganLema/TSA.git)
 cd TSA
+
+
 
 2️⃣ Start Backend
 cd backend
@@ -125,6 +152,9 @@ Backend runs on:
 http://localhost:5000
 
 
+
+
+
 3️⃣ Start Frontend
 cd frontend
 npm install
@@ -133,6 +163,8 @@ npm start
 Frontend runs on:
 http://localhost:3000
 
+
+
 API Endpoints
 
 | Method | Endpoint            | Description        |
@@ -140,6 +172,10 @@ API Endpoints
 | GET    | `/api/students`     | Fetch all students |
 | POST   | `/api/students`     | Add a new student  |
 | DELETE | `/api/students/:id` | Delete a student   |
+
+
+
+
 
 
 What This Project Demonstrates
@@ -160,6 +196,9 @@ GitHub workflow & version control
 
 
 
+
+
+
 Future Improvements
 
 ✏️ Edit student details
@@ -177,6 +216,8 @@ Future Improvements
 
 
 
+
+
 👨‍💻 Author
 
 REGAN
@@ -185,6 +226,9 @@ REGAN
 🌍 Tanzania
 
 Passionate about building scalable web applications and backend systems.
+
+
+
 
 
 📜 License
